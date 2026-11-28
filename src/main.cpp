@@ -138,7 +138,7 @@ int main()
     {
         visualizer.SetInitialVisualizerMode(true);
         visualizer.SetInitialRendererName("VulkanVisualizer");
-        visualizer.SetInitialWindowMode(VulkanWindowMode::Window, 1280, 720);
+        visualizer.SetInitialWindowMode(VulkanWindowMode::Window, 1920, 1080);
         visualizer.SetInitialMaxVertexCount(100000);
         visualizer.SetInitialUseMSAA(true, 8);
         visualizer.SetInitialShowLiveTimingInfo(false);

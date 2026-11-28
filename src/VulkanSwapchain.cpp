@@ -218,7 +218,7 @@ void VulkanSwapchain::ChoosePresentMode(const VulkanDevice& device)
 {
     const std::vector<vk::PresentModeKHR>& availablePresentModes = device.GetPhysicalDeviceInfo().presentModes_;
     const std::array<vk::PresentModeKHR, 2> preferredPresentModes = {{vk::PresentModeKHR::eMailbox, vk::PresentModeKHR::eFifo}};
-    //const std::array<vk::PresentModeKHR, 1> preferredPresentModes = {{vk::PresentModeKHR::eFifo}};
+    // const std::array<vk::PresentModeKHR, 1> preferredPresentModes = {{vk::PresentModeKHR::eFifo}};
 
     // Preferred present modes are considered in order.
     for (const vk::PresentModeKHR& presentMode : preferredPresentModes)
