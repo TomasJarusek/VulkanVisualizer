@@ -17,7 +17,7 @@ The underlying implementation works as follows: Each Vulkan concept (device, swa
 - [GLFW](https://www.glfw.org) - window handling
 - Vulkan 1.3 - mainly for dynamic rendering
 - Dynamic Vulkan loading
-- Vulkan-Hpp headers - without RAII
+- Vulkan-Hpp headers
 - Usage and synchronization of multiple queues (transfer and graphics)
 - [Shaderc](https://github.com/google/shaderc) - shader compilation
 - [VMA](https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator) - memory allocation and management
@@ -66,7 +66,7 @@ The underlying implementation works as follows: Each Vulkan concept (device, swa
 5. Click **Configure** again, then click **Generate**.
 6. Click **Open Project** to launch Visual Studio. Set `VulkanVisualizer` as the startup project, and press **F5** to build and run the application.
 
-## Authors
+## Author
 
 Ing. Tomáš Jarůšek \[[LinkedIn](https://www.linkedin.com/in/tomáš-jarůšek-7a765284)\]
 
