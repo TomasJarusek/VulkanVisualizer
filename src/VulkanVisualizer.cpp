@@ -1174,7 +1174,7 @@ void VulkanVisualizer::HandleEvents()
 void VulkanVisualizer::DrawTriangle(const glm::vec3& firstVertexPos, const glm::vec3& secondVertexPos, const glm::vec3& thirdVertexPos, const glm::vec4& color, const glm::vec3& normal)
 {
     // Guard against vertex overflow.
-    if (this->vertices_.size() + 3 > this->internalConfig_.maxVertexCount_)
+    if (this->vertices_.size() + this->transparentTriangles_.size()*3 + 3 > this->internalConfig_.maxVertexCount_)
     {
         return;
     }

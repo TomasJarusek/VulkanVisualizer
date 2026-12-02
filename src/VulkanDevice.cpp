@@ -576,7 +576,7 @@ void VulkanDevice::PickPhysicalDevice(const VulkanInstance& instance, const Vulk
     {
         if (firstInfo.second.physicalDeviceProperties_.deviceType == secondInfo.second.physicalDeviceProperties_.deviceType)
         {
-            return firstInfo.second.vulkanVersion_ >= secondInfo.second.vulkanVersion_;
+            return firstInfo.second.vulkanVersion_ > secondInfo.second.vulkanVersion_;
         }
         else
         {

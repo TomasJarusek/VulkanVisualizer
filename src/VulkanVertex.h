@@ -81,9 +81,8 @@ struct VulkanVertex
     {
         // return this->ToTuple() == vertex.ToTuple();
 
-
         // Measurably faster.
-        return this->position_.x == vertex.position_.x && this->position_.y == vertex.position_.y && this->position_.z == vertex.position_.z && this->color_.x == vertex.color_.x && this->color_.y == vertex.color_.y && this->color_.z == vertex.color_.z;
+        return this->position_.x == vertex.position_.x && this->position_.y == vertex.position_.y && this->position_.z == vertex.position_.z && this->color_.r == vertex.color_.r && this->color_.g == vertex.color_.g && this->color_.b == vertex.color_.b && this->color_.a == vertex.color_.a && this->normal_.x == vertex.normal_.x && this->normal_.y == vertex.normal_.y && this->normal_.z == vertex.normal_.z;
     }
 };
 
